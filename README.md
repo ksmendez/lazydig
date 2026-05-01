@@ -62,6 +62,25 @@ Make sure `~/go/bin` is in your `$PATH`:
 export PATH="$PATH:$HOME/go/bin"
 ```
 
+## FAQ
+
+**1. Was this AI made?**
+No. I used this project as a way to learn Go.
+
+**2. What does this do that `dig`/`nslookup`/`whois` doesn't?**
+Literally nothing. This project wasn't meant to be groundbreaking or solve a problem — it was created as a starting project to learn Go but also hated having to run two separate commands and manually specify a list of record types.
+
+**3. Why "lazydig"?**
+Couldn't think of a better name, but also hated having to run two separate commands and manually specify a list of record types. In my day-to-day I need all DNS records anyway, so this just wraps it all into one shot.
+
+**4. Why Go?**
+It seems like a very interesting language. I already know JavaScript/TypeScript and there's a lot of hype behind Go, so I figured I'd jump on the train and learn.
+
+**5. Will you add more features?**
+Maybe. I don't know — I could try adding other things, but it already does everything I need in my day-to-day.
+
+---
+
 ## Built With
 
 - [Cobra](https://github.com/spf13/cobra) — CLI framework
